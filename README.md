@@ -16,10 +16,11 @@ I like building things end to end, then securing, automating and monitoring them
 
 | Project | What it shows |
 |---|---|
+| [guardian-ia](https://github.com/SaTliX/guardian-ia) | Managed security monitoring for SMBs: Wazuh detection rules mapped to MITRE ATT&CK, Gophish, LLM-explained alerts, and a documented security review of its own backend |
 | [sentiment-ai](https://github.com/SaTliX/sentiment-ai) | Full DevSecOps chain around a FastAPI service: Jenkins, SonarQube, Trivy, Terraform, GHCR, Prometheus & Grafana |
 | [urlshortener](https://github.com/SaTliX/urlshortener) | Team project: containerised FastAPI API deployed through a Jenkins CI/CD pipeline with IaC and monitoring |
 
-*More security, network and cloud projects coming soon.*
+*More network and cloud projects coming soon.*
 
 #### 🛠️ Tech
 
