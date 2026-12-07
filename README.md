@@ -18,10 +18,11 @@ I like building things end to end, then securing, automating and monitoring them
 |---|---|
 | [guardian-ia](https://github.com/SaTliX/guardian-ia) | Managed security monitoring for SMBs: Wazuh detection rules mapped to MITRE ATT&CK, Gophish, LLM-explained alerts, and a documented security review of its own backend |
 | [campus-network-security-lab](https://github.com/SaTliX/campus-network-security-lab) | Cisco campus and routing labs (STP, LACP, DHCP snooping, DAI, OSPF, EIGRP, HSRP, eBGP), a critical review of their security and a Python audit tool run in CI |
+| [aws-architecture-patterns](https://github.com/SaTliX/aws-architecture-patterns) | Monolith, microservices and event-driven AWS architectures in CloudFormation: security review of my course templates and a hardened rebuild (0 Checkov failures, cfn-lint, tested Lambdas) |
 | [sentiment-ai](https://github.com/SaTliX/sentiment-ai) | Full DevSecOps chain around a FastAPI service: Jenkins, SonarQube, Trivy, Terraform, GHCR, Prometheus & Grafana |
 | [urlshortener](https://github.com/SaTliX/urlshortener) | Team project: containerised FastAPI API deployed through a Jenkins CI/CD pipeline with IaC and monitoring |
 
-*More cloud and systems projects coming soon.*
+*More systems and security projects coming soon.*
 
 #### 🛠️ Tech
 
