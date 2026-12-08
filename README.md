@@ -7,7 +7,8 @@ I like building things end to end, then securing, automating and monitoring them
 #### 🔐 Focus areas
 
 - **DevSecOps**: CI/CD pipelines with built-in quality and security gates (SonarQube, Trivy)
-- **Infrastructure as Code**: Terraform, Docker, Docker Compose
+- **Cloud security**: Azure (private endpoints, RBAC, Azure Policy) and AWS, tested with Checkov
+- **Infrastructure as Code**: Terraform, CloudFormation, Docker, Docker Compose
 - **Monitoring**: Prometheus, Grafana
 - **Security operations**: SIEM and detection (Wazuh), phishing simulation (Gophish)
 - **Networking**: routing and switching (CCNP coursework)
@@ -30,7 +31,7 @@ I like building things end to end, then securing, automating and monitoring them
 
 #### 🛠️ Tech
 
-`Python` `Rust` `TypeScript` `Bash` `Docker` `Terraform` `Jenkins` `GitHub Actions` `PostgreSQL` `Prometheus` `Grafana` `Wazuh` `Linux`
+`Python` `Rust` `TypeScript` `Bash` `Docker` `Terraform` `Azure` `AWS` `Jenkins` `GitHub Actions` `PostgreSQL` `Prometheus` `Grafana` `Wazuh` `Linux`
 
 #### 🌍 Languages
 
