@@ -22,6 +22,7 @@ I like building things end to end, then securing, automating and monitoring them
 | [web-pentest-writeups](https://github.com/SaTliX/web-pentest-writeups) | Web application pentest of DVWA, bWAPP, Juice Shop and Mutillidae: professional report of 11 findings with evidence, and tested server-side fixes that replay every attack |
 | [windows-hardening](https://github.com/SaTliX/windows-hardening) | Windows 11 hardening with built-in Microsoft Defender features (ASR rules, PUA, driver blocklist) with validated undo, kernel driver audit and update checks; PowerShell, Pester-tested |
 | [dataops-secure-pipeline](https://github.com/SaTliX/dataops-secure-pipeline) | Batch data pipeline (Azurite, SQLite, dbt, Airflow 3) with a record contract, quarantine, and quality and secret-scan gates that stop it; tested end to end in CI, including the real DAG |
+| [azure-secure-landing-zone](https://github.com/SaTliX/azure-secure-landing-zone) | Private-by-default Azure foundation in Terraform: hub-spoke network, Key Vault and storage behind private endpoints, keyless workload identity, Azure Policy; 20 tests and 7 mutation checks in CI |
 | [sentiment-ai](https://github.com/SaTliX/sentiment-ai) | Full DevSecOps chain around a FastAPI service: Jenkins, SonarQube, Trivy, Terraform, GHCR, Prometheus & Grafana |
 | [urlshortener](https://github.com/SaTliX/urlshortener) | Team project: containerised FastAPI API deployed through a Jenkins CI/CD pipeline with IaC and monitoring |
 
